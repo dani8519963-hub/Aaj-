@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="Aaj logo">
+  <rect x="0" y="0" width="1024" height="1024" rx="224" fill="#3B6FF0" />
+  <path d="M308 568 A204 204 0 0 1 716 568 Z" fill="#FFFFFF" />
+  <line x1="236" y1="628" x2="788" y2="628" stroke="#FFFFFF" stroke-width="56" stroke-linecap="round" />
+</svg>

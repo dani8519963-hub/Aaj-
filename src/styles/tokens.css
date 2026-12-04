@@ -1,0 +1,96 @@
+:root {
+  /* Light Theme Colors */
+  --bg-page: #F6F7F9;
+  --bg-card: #FFFFFF;
+  --bg-subtle: #ECEEF2;
+  --bg-elevated: rgba(255, 255, 255, 0.94);
+
+  --text-primary: #111827;
+  --text-secondary: #6B7280;
+  --text-muted: #9CA3AF;
+
+  --accent: #3B6FF0;
+  --accent-hover: #2E5CE0;
+  --accent-soft: rgba(59, 111, 240, 0.10);
+  --accent-text: #FFFFFF;
+
+  --border-subtle: rgba(17, 24, 39, 0.08);
+  --border-strong: rgba(17, 24, 39, 0.16);
+  --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.06);
+
+  --danger: #DC2626;
+  --danger-soft: rgba(220, 38, 38, 0.10);
+  --warning: #B45309;
+  --warning-soft: rgba(180, 83, 9, 0.10);
+  --success: #15803D;
+  --success-soft: rgba(21, 128, 61, 0.10);
+
+  --skeleton-base: #E5E7EB;
+  --skeleton-shine: rgba(255, 255, 255, 0.65);
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --text-clock: clamp(2.5rem, 11vw, 3.5rem); /* 56px at >= 375px, safe at 320px */
+  --text-title: 1.25rem; /* 20px */
+  --text-body: 0.9375rem; /* 15px */
+  --text-label: 0.8125rem; /* 13px */
+
+  /* Spacing Scale: 4 / 8 / 16 / 24 / 32 */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-card: 16px;
+  --radius-full: 9999px;
+
+  /* Safe Area Insets (Capacitor / notch / gesture bar) */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 150ms;
+  --duration-page: 200ms;
+
+  /* Layout */
+  --max-width: 1100px;
+  --nav-height-mobile: 60px;
+  --nav-height-desktop: 64px;
+}
+
+:root.dark {
+  --bg-page: #0F1115;
+  --bg-card: #171A21;
+  --bg-subtle: #21252F;
+  --bg-elevated: rgba(23, 26, 33, 0.94);
+
+  --text-primary: #F3F4F6;
+  --text-secondary: #9CA3AF;
+  --text-muted: #6B7280;
+
+  --accent: #3B6FF0;
+  --accent-hover: #5683F5;
+  --accent-soft: rgba(59, 111, 240, 0.18);
+  --accent-text: #FFFFFF;
+
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.32);
+
+  --danger: #F87171;
+  --danger-soft: rgba(248, 113, 113, 0.14);
+  --warning: #FBBF24;
+  --warning-soft: rgba(251, 191, 36, 0.14);
+  --success: #4ADE80;
+  --success-soft: rgba(74, 222, 128, 0.14);
+
+  --skeleton-base: #232732;
+  --skeleton-shine: rgba(255, 255, 255, 0.08);
+}

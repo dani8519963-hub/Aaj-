@@ -1,0 +1,16 @@
+{
+  "appId": "com.aaj.dashboard",
+  "appName": "Aaj",
+  "webDir": "dist",
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    },
+    "SplashScreen": {
+      "backgroundColor": "#FFFFFF",
+      "launchAutoHide": true,
+      "launchShowDuration": 500,
+      "showSpinner": false
+    }
+  }
+}
